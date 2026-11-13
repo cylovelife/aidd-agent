@@ -6,6 +6,7 @@
 | 开发与维护 | [工程架构](engineering/architecture.md) | 模块职责、依赖边界、扩展方式与验证 |
 | 查看本次重构 | [计划](engineering/architecture-plan.md)、[验收](engineering/architecture-verification.md) | 行为对账、兼容与交付证据 |
 | 查CYP参赛记录 | [历史研究索引](competitions/cyp/README.md) | 各轮方案/结果、方法报告、提交记录与复现 |
+| IL-7Rα 可行性验证 | [有限基线协议与状态](research/il7ra-pilot/README.md) | 靶点审计、工具准备、免费资源和正式参赛前的验证 |
 
 根级round*-plan、证据JSON及CYP报告保留原位置：路径和字节参与已保存实验的
 来源校验。它们是冻结研究兼容区，新学习和工程文档进入对应子目录。
