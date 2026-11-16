@@ -48,8 +48,8 @@
 
 | 路线 | 本轮角色 | 晋级依据与边界 |
 |---|---|---|
-| [BoltzGen](https://github.com/HannesStark/boltzgen) | 已跑通的生成主线；热点与not_binding修复已见风险 | 同时保留内置质量/多样性基线；不是我们原创。锁定每次平台版本、配置、输出与检查点 |
-| [RFD4-Proteina](https://github.com/RosettaCommons/RFD4-Proteina) | 第一挑战者；条件生成、局部扩散与reward-guided search | 先用4–8条/有限费用验证平台和结构映射；不从本机macOS强装CUDA。搜索oracle不能与最终验证混同 |
+| [BoltzGen](https://github.com/HannesStark/boltzgen) | W1基线；首阶段后不作为主要扩量路线 | 同时保留内置质量/多样性基线；不是我们原创。锁定每次平台版本、配置、输出与检查点 |
+| [RFD4-Proteina](https://github.com/RosettaCommons/RFD4-Proteina) | 首阶段后主扩量路线；已完成16条生成和14次Full，暂留7条 | 先用4–8条/有限费用验证平台和结构映射；不从本机macOS强装CUDA。搜索oracle不能与最终验证混同 |
 | [BindCraft2](https://github.com/PacesaLab/BindCraft2)（旧BindCraft作基线） | 第二挑战者，提供不同生成机制 | 优先有界轨迹数，不能设置“直到获得N条成功”造成无限成本；已读原始参考：max_trajectories须显式设置；benchmark关闭autotune/desperation；平台输入文档已确认最大轨迹数、单卡和高级campaign JSON；首个任务117533原生campaign与日志已验证4轨迹、1重设计候选、1卡/1worker与关闭自适应；最终产出仍以任务回执为准。BC2是hosting-restricted source-available许可，不能沿用BC1的MIT假设 |
 | [PXDesign](https://github.com/bytedance/PXDesign) / RFdiffusion3+MPNN | 条件备选 | 只有已用路线不足且现有算力可运行时增加；不为覆盖模型清单搭重环境 |
 | ESMFold2 Full + target-only MSA | 统一外部复折叠与赛事条件近似 | seed42单样本、固定10/10Å、本地双方向评分；官方精确权重/库/cutoff聚合未知 |
@@ -118,3 +118,6 @@ TL1A只是后备赛道：只有IL7RA受共同不可解决限制且仍有足够�
 已读取：项目AGENTS.md、skills-index、engineering-workflow、Python code-style/data-runtime、现有架构与CYP复盘、IL7RA先导/完整目标结果。
 本轮采用原生网页检索和GitHub原始仓库；本机未发现googler命令，不为检索安装额外全局工具。
 验证：官方网页规则/靶点回读、当前团队余额/工具目录、锁定source hashes、原始mmCIF编号与糖链原子、本地SASA/距离审计、已检查纯parse_range的映射验证。任务回执和最终结果另见results；不能以协议文本或任务启动冒充生物结果。
+
+
+11月16日首阶段状态及后续预算分配以[next-stage.md](next-stage.md)为准：W1/W2与W3首批闭环，RFD4成为当前主线；这不修改四份既有冻结实验协议。

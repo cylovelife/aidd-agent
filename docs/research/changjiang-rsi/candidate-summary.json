@@ -1,5 +1,5 @@
 {
-  "scope": "W1 and W2 RFD4 generated pool; no wet-lab or official admission labels",
+  "scope": "W1, W2 and W3 initial structural pool; no wet-lab or admission labels",
   "family_rule": "connected components at sequence identity>=0.7 OR max(TM1,TM2)>=0.7",
   "candidates": [
     {
@@ -176,7 +176,7 @@
       ],
       "candidate": "W1-B/input_2",
       "generator_task_id": 117286,
-      "family": 7,
+      "family": 3,
       "full_evaluation": {
         "task_id": 117441,
         "platform_ipsae_min": 0.378229,
@@ -184,7 +184,8 @@
         "full_target_gate_pass": false,
         "disposition": "hold_geometry_and_pose_shift_despite_score",
         "pose_rmsd_A": 4.853169,
-        "projected_glycan_min_A": 18.024741
+        "projected_glycan_min_A": 18.024741,
+        "protein_heavy_min_A": 1.97486
       },
       "exploratory_developability": {
         "composition_entropy_bits": 3.6560958899740834,
@@ -215,7 +216,7 @@
       ],
       "candidate": "W1-B/input_6",
       "generator_task_id": 117286,
-      "family": 8,
+      "family": 7,
       "full_evaluation": {
         "task_id": 117458,
         "platform_ipsae_min": 0.335896,
@@ -223,7 +224,8 @@
         "full_target_gate_pass": true,
         "disposition": "provisional_candidate_single_family_not_wave_expansion",
         "pose_rmsd_A": 1.289912,
-        "projected_glycan_min_A": 15.070306
+        "projected_glycan_min_A": 15.070306,
+        "protein_heavy_min_A": 2.00323
       },
       "exploratory_developability": {
         "composition_entropy_bits": 3.180272639044873,
@@ -253,7 +255,7 @@
       ],
       "candidate": "W1-B/input_3",
       "generator_task_id": 117286,
-      "family": 9,
+      "family": 3,
       "full_evaluation": null
     },
     {
@@ -273,7 +275,7 @@
       ],
       "candidate": "W1-B/input_1",
       "generator_task_id": 117286,
-      "family": 10,
+      "family": 8,
       "full_evaluation": {
         "task_id": 117472,
         "platform_ipsae_min": 0.344172,
@@ -281,7 +283,8 @@
         "full_target_gate_pass": false,
         "disposition": "hold_protein_clashes",
         "pose_rmsd_A": 2.575736,
-        "projected_glycan_min_A": 16.298039
+        "projected_glycan_min_A": 16.298039,
+        "protein_heavy_min_A": 1.498709
       },
       "exploratory_developability": {
         "composition_entropy_bits": 3.203617762607919,
@@ -312,7 +315,7 @@
       ],
       "candidate": "W1-B/input_7",
       "generator_task_id": 117286,
-      "family": 11,
+      "family": 9,
       "full_evaluation": null
     },
     {
@@ -334,7 +337,7 @@
       ],
       "candidate": "W1-B/input_5",
       "generator_task_id": 117286,
-      "family": 12,
+      "family": 3,
       "full_evaluation": null
     },
     {
@@ -399,7 +402,8 @@
         "full_target_gate_pass": false,
         "disposition": "reserve_low_interface_confidence_and_pose_shift",
         "pose_rmsd_A": 6.193137,
-        "projected_glycan_min_A": 16.274431
+        "projected_glycan_min_A": 16.274431,
+        "protein_heavy_min_A": 2.378197
       },
       "exploratory_developability": {
         "composition_entropy_bits": 3.585203580667465,
@@ -449,7 +453,7 @@
       ],
       "candidate": "W1-C/input_7",
       "generator_task_id": 117291,
-      "family": 13,
+      "family": 10,
       "full_evaluation": null
     },
     {
@@ -469,7 +473,7 @@
       ],
       "candidate": "W1-C/input_6",
       "generator_task_id": 117291,
-      "family": 14,
+      "family": 11,
       "full_evaluation": null
     },
     {
@@ -489,7 +493,7 @@
       ],
       "candidate": "W1-C/input_4",
       "generator_task_id": 117291,
-      "family": 15,
+      "family": 12,
       "full_evaluation": null
     },
     {
@@ -509,7 +513,7 @@
       ],
       "candidate": "W1-C/input_5",
       "generator_task_id": 117291,
-      "family": 16,
+      "family": 13,
       "full_evaluation": null
     },
     {
@@ -571,7 +575,7 @@
       "native_confidence_available": false,
       "candidate": "W2-RFD4/candidate_0001",
       "generator_task_id": 117566,
-      "family": 17,
+      "family": 14,
       "full_evaluation": {
         "task_id": 117654,
         "platform_ipsae_min": 0.51595,
@@ -580,8 +584,7 @@
         "disposition": "provisional_new_family_candidate",
         "pose_rmsd_A": 2.789555,
         "projected_glycan_min_A": 12.615698,
-        "protein_heavy_min_A": 2.727683,
-        "protein_heavy_pairs_lt2A": 0
+        "protein_heavy_min_A": 2.727683
       },
       "exploratory_developability": {
         "composition_entropy_bits": 3.7564995994689525,
@@ -621,8 +624,7 @@
         "disposition": "reject_no_confident_interface_and_pose_shift",
         "pose_rmsd_A": 15.809677,
         "projected_glycan_min_A": 9.718013,
-        "protein_heavy_min_A": 1.72049,
-        "protein_heavy_pairs_lt2A": 1
+        "protein_heavy_min_A": 1.72049
       },
       "exploratory_developability": {
         "composition_entropy_bits": 3.9281332625014547,
@@ -659,7 +661,7 @@
       "native_confidence_available": false,
       "candidate": "W2-RFD4/candidate_0003",
       "generator_task_id": 117566,
-      "family": 18,
+      "family": 15,
       "full_evaluation": {
         "task_id": 117694,
         "platform_ipsae_min": 0.694238,
@@ -668,8 +670,7 @@
         "disposition": "provisional_new_family_candidate",
         "pose_rmsd_A": 1.441318,
         "projected_glycan_min_A": 14.521727,
-        "protein_heavy_min_A": 2.72757,
-        "protein_heavy_pairs_lt2A": 0
+        "protein_heavy_min_A": 2.72757
       },
       "exploratory_developability": {
         "composition_entropy_bits": 3.620664197636539,
@@ -700,7 +701,7 @@
       "native_confidence_available": false,
       "candidate": "W2-RFD4/candidate_0004",
       "generator_task_id": 117566,
-      "family": 19,
+      "family": 16,
       "full_evaluation": {
         "task_id": 117710,
         "platform_ipsae_min": 0.191463,
@@ -709,8 +710,7 @@
         "disposition": "reserve_below_interface_gate",
         "pose_rmsd_A": 2.265876,
         "projected_glycan_min_A": 14.850252,
-        "protein_heavy_min_A": 2.730054,
-        "protein_heavy_pairs_lt2A": 0
+        "protein_heavy_min_A": 2.730054
       },
       "exploratory_developability": {
         "composition_entropy_bits": 3.3602283687501293,
@@ -723,6 +723,482 @@
         "hydrophobic_SASA_fraction": 0.21047352139091424,
         "binder_SASA_buried_upon_binding_A2": 773.3419497309183
       }
+    },
+    {
+      "length": 85,
+      "sequence_sha256": "64896b74a304a53f0e8718a60d145d27dd37fd095d3fb9089ef378d6d4bcb90c",
+      "pass_filters": false,
+      "failed_filters": "i_pTM",
+      "protein_heavy_min_A": 1.2934177244496345,
+      "protein_heavy_pairs_lt2A": 2,
+      "requested_hotspot_contacts": [
+        159,
+        211,
+        212
+      ],
+      "candidate": "W2-BC2/naturalPower_IL7RA_W2_BC2_probe1_denovo_l85_2aaf869b86a2b287_candidate1",
+      "generator_task_id": 117533,
+      "family": 24,
+      "full_evaluation": null
+    },
+    {
+      "length": 98,
+      "sequence_sha256": "b3d2c48d43eb7c6a69c4fc3348e6dea0282dd8b3a9f500906d1650ce78c0b15e",
+      "pass_filters": true,
+      "failed_filters": "",
+      "protein_heavy_min_A": 1.6130369709365082,
+      "protein_heavy_pairs_lt2A": 3,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W2-BC2/naturalPower_IL7RA_W2_BC2_probe1_denovo_l98_f707f307d4868d16_candidate1",
+      "generator_task_id": 117533,
+      "family": 25,
+      "full_evaluation": null
+    },
+    {
+      "length": 77,
+      "sequence_sha256": "e388ed8c13352bcb5019ac753434cb6f8f65efc0990519d0ac4b6778f72230bd",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.7033134447190386,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W3-RFD4-B/candidate_0001",
+      "generator_task_id": 117745,
+      "family": 17,
+      "full_evaluation": {
+        "task_id": 117844,
+        "platform_ipsae_min": 0.674344,
+        "platform_ipsae_max": 0.780818,
+        "full_target_gate_pass": true,
+        "disposition": "provisional_pass",
+        "pose_rmsd_A": 1.7313030360284574,
+        "projected_glycan_min_A": 14.924403571363378,
+        "protein_heavy_min_A": 2.245079278945923,
+        "pose_review": "maintains all four requested hotspots and close generator pose"
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.8160748318010214,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -6,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4905.411084525447,
+        "hydrophobic_AVILMFWY_SASA_A2": 1027.107401280107,
+        "hydrophobic_SASA_fraction": 0.20938253361073206,
+        "binder_SASA_buried_upon_binding_A2": 879.9281208572893
+      }
+    },
+    {
+      "length": 79,
+      "sequence_sha256": "e74bbf3654c545af0d674281e770e1828fc870ac09ac4c76195b63463ae62fba",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.3713684551725347,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W3-RFD4-B/candidate_0002",
+      "generator_task_id": 117745,
+      "family": 3,
+      "full_evaluation": {
+        "task_id": 117881,
+        "platform_ipsae_min": 0.103107,
+        "platform_ipsae_max": 0.184816,
+        "full_target_gate_pass": false,
+        "disposition": "reject_interface_and_context",
+        "pose_rmsd_A": 41.81079866187429,
+        "projected_glycan_min_A": 0.4627256009535347,
+        "protein_heavy_min_A": 1.3467986583709717,
+        "pose_review": "lost all requested hotspots; 41.811 A pose displacement and protein/glycan clashes"
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 2.982627783239744,
+        "longest_identical_run": 4,
+        "charge_balance_KR_minus_DE": 0,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4412.424599307097,
+        "hydrophobic_AVILMFWY_SASA_A2": 885.4843416244263,
+        "hydrophobic_SASA_fraction": 0.20067976725618786,
+        "binder_SASA_buried_upon_binding_A2": 696.9558459516588
+      }
+    },
+    {
+      "length": 70,
+      "sequence_sha256": "307784195b2bb4d8538b44e0a66fcfee6400d95161f0d6dc2cfd2eef85cc6d29",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.696374929549744,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W3-RFD4-B/candidate_0003",
+      "generator_task_id": 117745,
+      "family": 18,
+      "full_evaluation": {
+        "task_id": 117882,
+        "platform_ipsae_min": 0.610059,
+        "platform_ipsae_max": 0.746954,
+        "full_target_gate_pass": true,
+        "disposition": "provisional_pass",
+        "pose_rmsd_A": 1.5533716953149703,
+        "projected_glycan_min_A": 10.421895788242741,
+        "protein_heavy_min_A": 3.114224910736084,
+        "pose_review": "maintains all four requested hotspots and close generator pose"
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.57020783365077,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -7,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4394.912306280855,
+        "hydrophobic_AVILMFWY_SASA_A2": 1033.777329209314,
+        "hydrophobic_SASA_fraction": 0.235221378076628,
+        "binder_SASA_buried_upon_binding_A2": 657.7555680413598
+      }
+    },
+    {
+      "length": 72,
+      "sequence_sha256": "a13ecd79068c7bbce4005130c6808d2ed1f71f653586574c5e60d70d9cc30b30",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.168281713422038,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        159,
+        211,
+        212
+      ],
+      "candidate": "W3-RFD4-B/candidate_0004",
+      "generator_task_id": 117745,
+      "family": 19,
+      "full_evaluation": {
+        "task_id": 117911,
+        "platform_ipsae_min": 0.212898,
+        "platform_ipsae_max": 0.383515,
+        "full_target_gate_pass": false,
+        "disposition": "reserve_below_confidence_gate",
+        "pose_rmsd_A": 3.6080335772129626,
+        "projected_glycan_min_A": 11.987386324479225,
+        "protein_heavy_min_A": 2.803314685821533,
+        "pose_review": "requested hotspot contacts retained, but min ipSAE below frozen .30 gate"
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.4241341283321924,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -7,
+        "cysteine_count": 1,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4796.200012206039,
+        "hydrophobic_AVILMFWY_SASA_A2": 683.0321565145013,
+        "hydrophobic_SASA_fraction": 0.14241110770531373,
+        "binder_SASA_buried_upon_binding_A2": 645.1137740705735
+      }
+    },
+    {
+      "length": 100,
+      "sequence_sha256": "56254783d0aade7b0284e716f519d9145a73700c5f057652679fc3827a6d1fa6",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.7986540800718953,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W3-RFD4-B/candidate_0005",
+      "generator_task_id": 117745,
+      "family": 3,
+      "full_evaluation": {
+        "task_id": 117912,
+        "platform_ipsae_min": 0.0,
+        "platform_ipsae_max": 0.0,
+        "full_target_gate_pass": false,
+        "disposition": "reject_interface_and_context",
+        "pose_rmsd_A": 50.34964411113142,
+        "projected_glycan_min_A": 5.422013322647673,
+        "protein_heavy_min_A": 1.9755892753601074,
+        "pose_review": "all requested hotspots lost; 50.350 A pose shift, no confident interface, protein clash"
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.6410632005863586,
+        "longest_identical_run": 3,
+        "charge_balance_KR_minus_DE": -2,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 5436.50447287968,
+        "hydrophobic_AVILMFWY_SASA_A2": 913.9910779648764,
+        "hydrophobic_SASA_fraction": 0.16812109371460543,
+        "binder_SASA_buried_upon_binding_A2": 798.4966318427323
+      }
+    },
+    {
+      "length": 100,
+      "sequence_sha256": "c43938ab4b4d132410818fe1dc78a2cd152c21a0948fa6f9f22458379ecee24d",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.7047982075131327,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W3-RFD4-B/candidate_0006",
+      "generator_task_id": 117745,
+      "family": 3,
+      "full_evaluation": null
+    },
+    {
+      "length": 90,
+      "sequence_sha256": "b4e633b1549c0738ee2c9b68e5cff40e38e494df6de3c30194acb0e082fa13af",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.2188240089044227,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W3-RFD4-B/candidate_0007",
+      "generator_task_id": 117745,
+      "family": 3,
+      "full_evaluation": null
+    },
+    {
+      "length": 72,
+      "sequence_sha256": "4b55ecfa456cf6b816d15d5316a82c034db2bcb57c6f769b1b4ec661669096c0",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.4037012269482942,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W3-RFD4-B/candidate_0008",
+      "generator_task_id": 117745,
+      "family": 20,
+      "full_evaluation": {
+        "task_id": 117937,
+        "platform_ipsae_min": 0.641966,
+        "platform_ipsae_max": 0.765031,
+        "full_target_gate_pass": true,
+        "disposition": "provisional_pass",
+        "pose_rmsd_A": 1.7090667472631973,
+        "projected_glycan_min_A": 9.963746788214602,
+        "protein_heavy_min_A": 2.8762567043304443,
+        "pose_review": "all four requested hotspots retained; close generator pose and no severe context clash"
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.8343579349958476,
+        "longest_identical_run": 3,
+        "charge_balance_KR_minus_DE": -10,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4920.574961644906,
+        "hydrophobic_AVILMFWY_SASA_A2": 856.2718150784208,
+        "hydrophobic_SASA_fraction": 0.17401865061561353,
+        "binder_SASA_buried_upon_binding_A2": 793.7727823323476
+      }
+    },
+    {
+      "length": 77,
+      "sequence_sha256": "819faa05051511837a91daf15c7b03e4e000390612354822a93d5f9e46a827f3",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.467399450844171,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        78,
+        79,
+        81,
+        84
+      ],
+      "candidate": "W3-RFD4-C/candidate_0001",
+      "generator_task_id": 117812,
+      "family": 21,
+      "full_evaluation": {
+        "task_id": 117938,
+        "platform_ipsae_min": 0.531125,
+        "platform_ipsae_max": 0.668297,
+        "full_target_gate_pass": true,
+        "disposition": "provisional_pass",
+        "pose_rmsd_A": 2.2127445374233004,
+        "projected_glycan_min_A": 14.544493763678462,
+        "protein_heavy_min_A": 2.2588467597961426,
+        "pose_review": "all four requested hotspots retained; close generator pose and no severe context clash"
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.6915405224372555,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": 1,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 5170.141536382494,
+        "hydrophobic_AVILMFWY_SASA_A2": 1424.619980977179,
+        "hydrophobic_SASA_fraction": 0.27554757852412176,
+        "binder_SASA_buried_upon_binding_A2": 992.9243976340413
+      }
+    },
+    {
+      "length": 79,
+      "sequence_sha256": "c40b1ae4ba8783c9fd4074e6686933dfd647d986a777a0104e7be47b5d9e87a5",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.4786815628735246,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        78,
+        79,
+        81,
+        84
+      ],
+      "candidate": "W3-RFD4-C/candidate_0002",
+      "generator_task_id": 117812,
+      "family": 3,
+      "full_evaluation": {
+        "task_id": 117966,
+        "platform_ipsae_min": 0.0,
+        "platform_ipsae_max": 0.0,
+        "full_target_gate_pass": false,
+        "disposition": "reject_interface_and_context",
+        "pose_rmsd_A": 44.050816076520825,
+        "projected_glycan_min_A": 0.4590856489437615,
+        "protein_heavy_min_A": 1.6717778444290161,
+        "pose_review": "all requested hotspots lost; 44.051 A pose shift with protein/glycan clashes"
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.859063229859273,
+        "longest_identical_run": 3,
+        "charge_balance_KR_minus_DE": 0,
+        "cysteine_count": 3,
+        "cysteine_sg_pairs": [
+          {
+            "first": 9,
+            "second": 19,
+            "distance_A": 17.67938995361328
+          },
+          {
+            "first": 9,
+            "second": 62,
+            "distance_A": 17.182157516479492
+          },
+          {
+            "first": 19,
+            "second": 62,
+            "distance_A": 2.1404671669006348
+          }
+        ],
+        "isolated_binder_SASA_A2": 4702.438035919926,
+        "hydrophobic_AVILMFWY_SASA_A2": 868.596660049572,
+        "hydrophobic_SASA_fraction": 0.18471198416964377,
+        "binder_SASA_buried_upon_binding_A2": 1000.2268538281182
+      }
+    },
+    {
+      "length": 70,
+      "sequence_sha256": "dcdd5d79df3b67c8455abc0e0c9cad36b5f50044b1461168f61013a0679c9c78",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.1601308447749785,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        78,
+        79,
+        81,
+        84
+      ],
+      "candidate": "W3-RFD4-C/candidate_0003",
+      "generator_task_id": 117812,
+      "family": 22,
+      "full_evaluation": {
+        "task_id": 117967,
+        "platform_ipsae_min": 0.733594,
+        "platform_ipsae_max": 0.751419,
+        "full_target_gate_pass": true,
+        "disposition": "provisional_pass",
+        "pose_rmsd_A": 1.6017388105909647,
+        "projected_glycan_min_A": 15.139827300924734,
+        "protein_heavy_min_A": 2.416818857192993,
+        "pose_review": "all four requested hotspots retained, 1.602 A pose RMSD, no severe context clash"
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.686884632505994,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -13,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4798.589520144728,
+        "hydrophobic_AVILMFWY_SASA_A2": 1309.8597376245484,
+        "hydrophobic_SASA_fraction": 0.2729676568761902,
+        "binder_SASA_buried_upon_binding_A2": 1020.2414505356855
+      }
+    },
+    {
+      "length": 72,
+      "sequence_sha256": "39efca20f9159ee6ff1db35cb9442df5bd290e486027d3fcd51f413dbe293c4e",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.9609221963359014,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        78,
+        79,
+        81,
+        84
+      ],
+      "candidate": "W3-RFD4-C/candidate_0004",
+      "generator_task_id": 117812,
+      "family": 23,
+      "full_evaluation": {
+        "task_id": 117986,
+        "platform_ipsae_min": 0.0,
+        "platform_ipsae_max": 0.0,
+        "full_target_gate_pass": false,
+        "disposition": "reject_interface_and_context",
+        "pose_rmsd_A": 28.56420480075887,
+        "projected_glycan_min_A": 15.50726764797826,
+        "protein_heavy_min_A": 1.8856405019760132,
+        "pose_review": "all requested hotspots lost; 28.564 A pose displacement, no confident interface, protein clash"
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.454221201267556,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -11,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4381.645900858681,
+        "hydrophobic_AVILMFWY_SASA_A2": 580.3805034611191,
+        "hydrophobic_SASA_fraction": 0.13245718996767417,
+        "binder_SASA_buried_upon_binding_A2": 525.5280946675111
+      }
     }
   ],
   "developability_limitations": [
@@ -731,5 +1207,9 @@
     "Surface composition is not SAP, aggregation probability, free energy or expression.",
     "Small, adaptively selected computational pools cannot calibrate wet-lab success or affinity correlations."
   ],
-  "family_snapshot": "state/research/changjiang-rsi-20261116/w1-rfd4-all-clusters/clusters.json"
+  "family_snapshot": "state/research/changjiang-rsi-20261116/w3-initial-all-clusters/clusters.json",
+  "family_snapshot_sha256": "9eda4a2b1b7430ec79ad0e86f5c6f30816ea5e435f3fa2b6ec9c9e4f024066a3",
+  "discrete_candidate_budget_used": 44,
+  "structural_pool_count": 42,
+  "family_count": 25
 }
