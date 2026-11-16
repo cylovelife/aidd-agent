@@ -1,0 +1,735 @@
+{
+  "scope": "W1 and W2 RFD4 generated pool; no wet-lab or official admission labels",
+  "family_rule": "connected components at sequence identity>=0.7 OR max(TM1,TM2)>=0.7",
+  "candidates": [
+    {
+      "length": 71,
+      "sequence_sha256": "95cbdc9f5eacaef762bffbc701a0abdb52fc0d7f5f122922d0703f722beeced7",
+      "pass_filters": true,
+      "failed_filters": [],
+      "filter_rmsd": 1.28495,
+      "design_ipsae_min": 0.07077,
+      "protein_heavy_min_A": 2.4293781084511994,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [],
+      "candidate": "W1-A/input_6",
+      "generator_task_id": 117102,
+      "family": 1,
+      "full_evaluation": {
+        "task_id": 117228,
+        "platform_ipsae_min": 0.259228,
+        "platform_ipsae_max": 0.40942,
+        "full_target_gate_pass": false,
+        "disposition": "reserve_candidate_not_expansion",
+        "pose_rmsd_A": 1.396721,
+        "projected_glycan_min_A": 14.881297
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.2394062739262752,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -8,
+        "cysteine_count": 1,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4473.476564211444,
+        "hydrophobic_AVILMFWY_SASA_A2": 942.4627038658299,
+        "hydrophobic_SASA_fraction": 0.2106779124329583,
+        "binder_SASA_buried_upon_binding_A2": 823.8836535808314
+      }
+    },
+    {
+      "length": 84,
+      "sequence_sha256": "8b906953eb04ebf1048846538d09867366ee25de01e2fdd1f66b23fea1134b17",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_ALA_fraction_filter"
+      ],
+      "filter_rmsd": 1.92503,
+      "design_ipsae_min": 0.10547,
+      "protein_heavy_min_A": 2.841563589024778,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [],
+      "candidate": "W1-A/input_4",
+      "generator_task_id": 117102,
+      "family": 2,
+      "full_evaluation": null
+    },
+    {
+      "length": 92,
+      "sequence_sha256": "c910618f3d3bc7baa0681ee0465cf05edf64e5009bf39fb222d3ff1042f5c744",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter"
+      ],
+      "filter_rmsd": 24.17087,
+      "design_ipsae_min": 0.0,
+      "protein_heavy_min_A": 1.374947555915464,
+      "protein_heavy_pairs_lt2A": 1,
+      "requested_hotspot_contacts": [],
+      "candidate": "W1-A/input_2",
+      "generator_task_id": 117102,
+      "family": 3,
+      "full_evaluation": null
+    },
+    {
+      "length": 63,
+      "sequence_sha256": "ec2e0dec75b0b8352d4f3f870ea9cf86e30a607cad142b7f4b0362bc18fc92c6",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter",
+        "pass_designfolding-filter_rmsd_filter"
+      ],
+      "filter_rmsd": 4.49309,
+      "design_ipsae_min": 0.0,
+      "protein_heavy_min_A": 2.184072772932987,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [],
+      "candidate": "W1-A/input_5",
+      "generator_task_id": 117102,
+      "family": 4,
+      "full_evaluation": null
+    },
+    {
+      "length": 71,
+      "sequence_sha256": "ba8fa6e98b3bb566af084b957b87424e5b54ba014178c863b8bcabd4c70bc136",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter"
+      ],
+      "filter_rmsd": 21.06368,
+      "design_ipsae_min": 0.0,
+      "protein_heavy_min_A": 2.2317968536097643,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [],
+      "candidate": "W1-A/input_0",
+      "generator_task_id": 117102,
+      "family": 5,
+      "full_evaluation": null
+    },
+    {
+      "length": 97,
+      "sequence_sha256": "3a10a85fa5c184c86b38ef45c6f9ed7b13418008da06e1f4ec0e3389b000ab53",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter",
+        "pass_filter_rmsd_design_filter",
+        "pass_designfolding-filter_rmsd_filter",
+        "pass_ALA_fraction_filter"
+      ],
+      "filter_rmsd": 8.75588,
+      "design_ipsae_min": 0.0,
+      "protein_heavy_min_A": 2.9459138657611783,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [],
+      "candidate": "W1-A/input_7",
+      "generator_task_id": 117102,
+      "family": 6,
+      "full_evaluation": null
+    },
+    {
+      "length": 89,
+      "sequence_sha256": "f424cea7064ef8f35bc8ac545dc6f17a4d95d8e16bdd64493054048c43a72d72",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter"
+      ],
+      "filter_rmsd": 16.22613,
+      "design_ipsae_min": 0.0,
+      "protein_heavy_min_A": 3.223570181650082,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [],
+      "candidate": "W1-A/input_3",
+      "generator_task_id": 117102,
+      "family": 3,
+      "full_evaluation": null
+    },
+    {
+      "length": 76,
+      "sequence_sha256": "45c322b6491d85b83c6d4c4e8faa9ef3eff770179b4fb41375493b70e7b2a3bd",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter"
+      ],
+      "filter_rmsd": 15.26611,
+      "design_ipsae_min": 0.0,
+      "protein_heavy_min_A": 2.576650217093513,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [],
+      "candidate": "W1-A/input_1",
+      "generator_task_id": 117102,
+      "family": 5,
+      "full_evaluation": null
+    },
+    {
+      "length": 89,
+      "sequence_sha256": "359cf9e4c546ecbb67fd73c30a0c28599ef5672e71e687cd4c3ebf948fecb8ad",
+      "pass_filters": true,
+      "failed_filters": [],
+      "filter_rmsd": 1.20819,
+      "design_ipsae_min": 0.15538,
+      "protein_heavy_min_A": 2.3520412030861864,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W1-B/input_2",
+      "generator_task_id": 117286,
+      "family": 7,
+      "full_evaluation": {
+        "task_id": 117441,
+        "platform_ipsae_min": 0.378229,
+        "platform_ipsae_max": 0.53086,
+        "full_target_gate_pass": false,
+        "disposition": "hold_geometry_and_pose_shift_despite_score",
+        "pose_rmsd_A": 4.853169,
+        "projected_glycan_min_A": 18.024741
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.6560958899740834,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -5,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 5357.053355909354,
+        "hydrophobic_AVILMFWY_SASA_A2": 1271.9941967690547,
+        "hydrophobic_SASA_fraction": 0.23744288366400546,
+        "binder_SASA_buried_upon_binding_A2": 905.3955045354651
+      }
+    },
+    {
+      "length": 60,
+      "sequence_sha256": "a9fbea8325d0abb5fcedb2986f3397226c530fca162d1ca4d385a6a1adaa7511",
+      "pass_filters": true,
+      "failed_filters": [],
+      "filter_rmsd": 1.1343,
+      "design_ipsae_min": 0.0518,
+      "protein_heavy_min_A": 2.188796102182681,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W1-B/input_6",
+      "generator_task_id": 117286,
+      "family": 8,
+      "full_evaluation": {
+        "task_id": 117458,
+        "platform_ipsae_min": 0.335896,
+        "platform_ipsae_max": 0.529863,
+        "full_target_gate_pass": true,
+        "disposition": "provisional_candidate_single_family_not_wave_expansion",
+        "pose_rmsd_A": 1.289912,
+        "projected_glycan_min_A": 15.070306
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.180272639044873,
+        "longest_identical_run": 3,
+        "charge_balance_KR_minus_DE": -5,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4993.7931713568805,
+        "hydrophobic_AVILMFWY_SASA_A2": 1089.7508844563938,
+        "hydrophobic_SASA_fraction": 0.2182210690476582,
+        "binder_SASA_buried_upon_binding_A2": 1108.3525561511938
+      }
+    },
+    {
+      "length": 97,
+      "sequence_sha256": "625360aabf9f617d625420ae7bc7ae88ab813ef1a945f7ade4543dbae4085190",
+      "pass_filters": true,
+      "failed_filters": [],
+      "filter_rmsd": 1.09417,
+      "design_ipsae_min": 0.08379,
+      "protein_heavy_min_A": 1.8821649943330439,
+      "protein_heavy_pairs_lt2A": 1,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        212
+      ],
+      "candidate": "W1-B/input_3",
+      "generator_task_id": 117286,
+      "family": 9,
+      "full_evaluation": null
+    },
+    {
+      "length": 69,
+      "sequence_sha256": "ce9ced741aa0326aeddebdfd04db50e3c32c90fc2073f99a28d29b1ad8e8a053",
+      "pass_filters": true,
+      "failed_filters": [],
+      "filter_rmsd": 1.30056,
+      "design_ipsae_min": 0.03437,
+      "protein_heavy_min_A": 2.6393908510169255,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W1-B/input_1",
+      "generator_task_id": 117286,
+      "family": 10,
+      "full_evaluation": {
+        "task_id": 117472,
+        "platform_ipsae_min": 0.344172,
+        "platform_ipsae_max": 0.538914,
+        "full_target_gate_pass": false,
+        "disposition": "hold_protein_clashes",
+        "pose_rmsd_A": 2.575736,
+        "projected_glycan_min_A": 16.298039
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.203617762607919,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -8,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4744.070849021899,
+        "hydrophobic_AVILMFWY_SASA_A2": 911.6328602890152,
+        "hydrophobic_SASA_fraction": 0.1921625728833644,
+        "binder_SASA_buried_upon_binding_A2": 722.6061331541277
+      }
+    },
+    {
+      "length": 96,
+      "sequence_sha256": "c2d2f5bcb1968d8335a225b1f94daedc626df2606cc0014aab89fd301a73d561",
+      "pass_filters": true,
+      "failed_filters": [],
+      "filter_rmsd": 1.62162,
+      "design_ipsae_min": 0.05047,
+      "protein_heavy_min_A": 1.7093068184931899,
+      "protein_heavy_pairs_lt2A": 3,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "candidate": "W1-B/input_7",
+      "generator_task_id": 117286,
+      "family": 11,
+      "full_evaluation": null
+    },
+    {
+      "length": 90,
+      "sequence_sha256": "a6b6119daedfdbbaaff1276eb2fc8ae64783dc1c7730c5c9c4e79e161b0c5231",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter",
+        "pass_filter_rmsd_design_filter"
+      ],
+      "filter_rmsd": 12.60997,
+      "design_ipsae_min": 0.01269,
+      "protein_heavy_min_A": 1.5195553706802511,
+      "protein_heavy_pairs_lt2A": 2,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        212
+      ],
+      "candidate": "W1-B/input_5",
+      "generator_task_id": 117286,
+      "family": 12,
+      "full_evaluation": null
+    },
+    {
+      "length": 95,
+      "sequence_sha256": "735d9960ca0c84ec0060aebaa85964d148e5fdc26966a15d3dc02f48bacc53e4",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter"
+      ],
+      "filter_rmsd": 13.11622,
+      "design_ipsae_min": 0.00737,
+      "protein_heavy_min_A": 2.7800579185214005,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159
+      ],
+      "candidate": "W1-B/input_0",
+      "generator_task_id": 117286,
+      "family": 3,
+      "full_evaluation": null
+    },
+    {
+      "length": 90,
+      "sequence_sha256": "4959150007dd93c1d66256c523e0fba7ea6be2ff27c82f163c84d6a368167acd",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter",
+        "pass_filter_rmsd_design_filter",
+        "pass_designfolding-filter_rmsd_filter"
+      ],
+      "filter_rmsd": 18.09752,
+      "design_ipsae_min": 0.0,
+      "protein_heavy_min_A": 1.4139480054553297,
+      "protein_heavy_pairs_lt2A": 1,
+      "requested_hotspot_contacts": [],
+      "candidate": "W1-B/input_4",
+      "generator_task_id": 117286,
+      "family": 3,
+      "full_evaluation": null
+    },
+    {
+      "length": 89,
+      "sequence_sha256": "6a6af59d51f92b7c6020b1530faff305d266a2f65ca756d231c798296845732e",
+      "pass_filters": true,
+      "failed_filters": [],
+      "filter_rmsd": 1.0649,
+      "design_ipsae_min": 0.08228,
+      "protein_heavy_min_A": 2.023159844005717,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        78,
+        81
+      ],
+      "candidate": "W1-C/input_0",
+      "generator_task_id": 117291,
+      "family": 3,
+      "full_evaluation": {
+        "task_id": 117484,
+        "platform_ipsae_min": 0.18546,
+        "platform_ipsae_max": 0.22431,
+        "full_target_gate_pass": false,
+        "disposition": "reserve_low_interface_confidence_and_pose_shift",
+        "pose_rmsd_A": 6.193137,
+        "projected_glycan_min_A": 16.274431
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.585203580667465,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -9,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4807.72280857273,
+        "hydrophobic_AVILMFWY_SASA_A2": 1111.6587682598315,
+        "hydrophobic_SASA_fraction": 0.23122355687345666,
+        "binder_SASA_buried_upon_binding_A2": 581.4200941693043
+      }
+    },
+    {
+      "length": 93,
+      "sequence_sha256": "eb6a946188f8ba22515f26294f9a4ecb65248ee8e6c631dec2fcb6dd87b6c473",
+      "pass_filters": true,
+      "failed_filters": [],
+      "filter_rmsd": 1.52076,
+      "design_ipsae_min": 0.021,
+      "protein_heavy_min_A": 1.941668518223445,
+      "protein_heavy_pairs_lt2A": 1,
+      "requested_hotspot_contacts": [
+        78,
+        79
+      ],
+      "candidate": "W1-C/input_3",
+      "generator_task_id": 117291,
+      "family": 3,
+      "full_evaluation": null
+    },
+    {
+      "length": 90,
+      "sequence_sha256": "91360071fc0650d0341a9f5598965c73caf94a1c812a34598552b2b9484c1761",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_ALA_fraction_filter"
+      ],
+      "filter_rmsd": 1.68317,
+      "design_ipsae_min": 0.14507,
+      "protein_heavy_min_A": 1.9924793089174788,
+      "protein_heavy_pairs_lt2A": 1,
+      "requested_hotspot_contacts": [
+        78,
+        79,
+        81
+      ],
+      "candidate": "W1-C/input_7",
+      "generator_task_id": 117291,
+      "family": 13,
+      "full_evaluation": null
+    },
+    {
+      "length": 82,
+      "sequence_sha256": "9b4c5467d6a8783b4c64b85c075e211dac71d6806a3d0b74cdabdd4a2db257c9",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_ALA_fraction_filter"
+      ],
+      "filter_rmsd": 1.00091,
+      "design_ipsae_min": 0.12614,
+      "protein_heavy_min_A": 2.1297491255084653,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        78,
+        79
+      ],
+      "candidate": "W1-C/input_6",
+      "generator_task_id": 117291,
+      "family": 14,
+      "full_evaluation": null
+    },
+    {
+      "length": 76,
+      "sequence_sha256": "6f848b1d279b75a61ee2c4868672b9cb4a353c270544d3214220b4428886db05",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_ALA_fraction_filter"
+      ],
+      "filter_rmsd": 1.33456,
+      "design_ipsae_min": 0.0,
+      "protein_heavy_min_A": 1.316244802672787,
+      "protein_heavy_pairs_lt2A": 1,
+      "requested_hotspot_contacts": [
+        78,
+        79
+      ],
+      "candidate": "W1-C/input_4",
+      "generator_task_id": 117291,
+      "family": 15,
+      "full_evaluation": null
+    },
+    {
+      "length": 77,
+      "sequence_sha256": "f8bd171889759334e3548693d07c9db1d2e4975d5234d593ff0bdb1f01a4755c",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_designfolding-filter_rmsd_filter"
+      ],
+      "filter_rmsd": 1.06354,
+      "design_ipsae_min": 0.21293,
+      "protein_heavy_min_A": 2.3466682174199907,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        78,
+        79
+      ],
+      "candidate": "W1-C/input_5",
+      "generator_task_id": 117291,
+      "family": 16,
+      "full_evaluation": null
+    },
+    {
+      "length": 100,
+      "sequence_sha256": "aa880c19f2342dd42767155fbcaf46dd153ae2b689cfcb2e996564e091711825",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter"
+      ],
+      "filter_rmsd": 2.72813,
+      "design_ipsae_min": 0.08743,
+      "protein_heavy_min_A": 1.775610760534443,
+      "protein_heavy_pairs_lt2A": 3,
+      "requested_hotspot_contacts": [
+        78,
+        79,
+        81
+      ],
+      "candidate": "W1-C/input_1",
+      "generator_task_id": 117291,
+      "family": 3,
+      "full_evaluation": null
+    },
+    {
+      "length": 94,
+      "sequence_sha256": "42986c3d598e42d8956d3be52d1aa5ff1252490133a695efc0db76bae0c9e770",
+      "pass_filters": false,
+      "failed_filters": [
+        "pass_filter_rmsd_filter"
+      ],
+      "filter_rmsd": 13.47829,
+      "design_ipsae_min": 0.0,
+      "protein_heavy_min_A": 2.2402845637741557,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        79,
+        81,
+        84
+      ],
+      "candidate": "W1-C/input_2",
+      "generator_task_id": 117291,
+      "family": 3,
+      "full_evaluation": null
+    },
+    {
+      "length": 82,
+      "sequence_sha256": "6d57dc48433aeb1ad2d39fed89f1764d4af69f3b01bd131d66a409ceb5ec7ff2",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 3.028259312625541,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "native_hotspot_obedience": 0.0,
+      "native_confidence_available": false,
+      "candidate": "W2-RFD4/candidate_0001",
+      "generator_task_id": 117566,
+      "family": 17,
+      "full_evaluation": {
+        "task_id": 117654,
+        "platform_ipsae_min": 0.51595,
+        "platform_ipsae_max": 0.64692,
+        "full_target_gate_pass": true,
+        "disposition": "provisional_new_family_candidate",
+        "pose_rmsd_A": 2.789555,
+        "projected_glycan_min_A": 12.615698,
+        "protein_heavy_min_A": 2.727683,
+        "protein_heavy_pairs_lt2A": 0
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.7564995994689525,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -10,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 5192.921777633979,
+        "hydrophobic_AVILMFWY_SASA_A2": 1186.6562126879828,
+        "hydrophobic_SASA_fraction": 0.22851417053862347,
+        "binder_SASA_buried_upon_binding_A2": 760.3535878249595
+      }
+    },
+    {
+      "length": 99,
+      "sequence_sha256": "e732c55d25e031f8f929feb16f725e196e8ee1b9e8d02992cf696d276d81807e",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.4380846890426016,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "native_hotspot_obedience": 0.25,
+      "native_confidence_available": false,
+      "candidate": "W2-RFD4/candidate_0002",
+      "generator_task_id": 117566,
+      "family": 3,
+      "full_evaluation": {
+        "task_id": 117666,
+        "platform_ipsae_min": 0,
+        "platform_ipsae_max": 0,
+        "full_target_gate_pass": false,
+        "disposition": "reject_no_confident_interface_and_pose_shift",
+        "pose_rmsd_A": 15.809677,
+        "projected_glycan_min_A": 9.718013,
+        "protein_heavy_min_A": 1.72049,
+        "protein_heavy_pairs_lt2A": 1
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.9281332625014547,
+        "longest_identical_run": 3,
+        "charge_balance_KR_minus_DE": 1,
+        "cysteine_count": 2,
+        "cysteine_sg_pairs": [
+          {
+            "first": 15,
+            "second": 82,
+            "distance_A": 1.9917391538619995
+          }
+        ],
+        "isolated_binder_SASA_A2": 5414.161176900826,
+        "hydrophobic_AVILMFWY_SASA_A2": 1480.604016577351,
+        "hydrophobic_SASA_fraction": 0.27346877349980897,
+        "binder_SASA_buried_upon_binding_A2": 697.6961811100327
+      }
+    },
+    {
+      "length": 71,
+      "sequence_sha256": "6e603ec43bb2d3107890b517e5f0b65411143a52afaaedfb09d446d366f3d62d",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.511920460287197,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "native_hotspot_obedience": 0.75,
+      "native_confidence_available": false,
+      "candidate": "W2-RFD4/candidate_0003",
+      "generator_task_id": 117566,
+      "family": 18,
+      "full_evaluation": {
+        "task_id": 117694,
+        "platform_ipsae_min": 0.694238,
+        "platform_ipsae_max": 0.751686,
+        "full_target_gate_pass": true,
+        "disposition": "provisional_new_family_candidate",
+        "pose_rmsd_A": 1.441318,
+        "projected_glycan_min_A": 14.521727,
+        "protein_heavy_min_A": 2.72757,
+        "protein_heavy_pairs_lt2A": 0
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.620664197636539,
+        "longest_identical_run": 2,
+        "charge_balance_KR_minus_DE": -17,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 5136.989490347997,
+        "hydrophobic_AVILMFWY_SASA_A2": 1261.1296771606274,
+        "hydrophobic_SASA_fraction": 0.24549975808402796,
+        "binder_SASA_buried_upon_binding_A2": 1034.2628183716297
+      }
+    },
+    {
+      "length": 62,
+      "sequence_sha256": "946507e99f8a0eda0f1af4b59ee7aabaa8bdb75554bdb81b24cb5eb1d1f6265e",
+      "pass_filters": null,
+      "failed_filters": [],
+      "protein_heavy_min_A": 2.1903524990579797,
+      "protein_heavy_pairs_lt2A": 0,
+      "requested_hotspot_contacts": [
+        158,
+        159,
+        211,
+        212
+      ],
+      "native_hotspot_obedience": 0.5,
+      "native_confidence_available": false,
+      "candidate": "W2-RFD4/candidate_0004",
+      "generator_task_id": 117566,
+      "family": 19,
+      "full_evaluation": {
+        "task_id": 117710,
+        "platform_ipsae_min": 0.191463,
+        "platform_ipsae_max": 0.368685,
+        "full_target_gate_pass": false,
+        "disposition": "reserve_below_interface_gate",
+        "pose_rmsd_A": 2.265876,
+        "projected_glycan_min_A": 14.850252,
+        "protein_heavy_min_A": 2.730054,
+        "protein_heavy_pairs_lt2A": 0
+      },
+      "exploratory_developability": {
+        "composition_entropy_bits": 3.3602283687501293,
+        "longest_identical_run": 3,
+        "charge_balance_KR_minus_DE": -11,
+        "cysteine_count": 0,
+        "cysteine_sg_pairs": [],
+        "isolated_binder_SASA_A2": 4245.3959322511755,
+        "hydrophobic_AVILMFWY_SASA_A2": 893.5434315595681,
+        "hydrophobic_SASA_fraction": 0.21047352139091424,
+        "binder_SASA_buried_upon_binding_A2": 773.3419497309183
+      }
+    }
+  ],
+  "developability_limitations": [
+    "Composition entropy is not protein-language-model likelihood or structural information.",
+    "Charge balance omits histidine, termini and pKa shifts; not net charge at a stated pH.",
+    "Surface composition is not SAP, aggregation probability, free energy or expression.",
+    "Small, adaptively selected computational pools cannot calibrate wet-lab success or affinity correlations."
+  ],
+  "family_snapshot": "state/research/changjiang-rsi-20261116/w1-rfd4-all-clusters/clusters.json"
+}

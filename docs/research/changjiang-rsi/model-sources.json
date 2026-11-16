@@ -1,0 +1,42 @@
+[
+  {
+    "repo": "HannesStark/boltzgen",
+    "revision": "6472b44e8072187e6eaa51271ae6838245206013",
+    "source_url": "https://github.com/HannesStark/boltzgen/tree/6472b44e8072187e6eaa51271ae6838245206013",
+    "readme_sha256": "3f324ff2127414b6470c4d46a9fbd0ddc4f426615dd16937b9730832172952d0",
+    "readme_bytes": 38027,
+    "local_readme": "state/research/changjiang-rsi-20261116/sources/HannesStark-boltzgen-README.md",
+    "retrieved_date": "2026-11-16",
+    "execution_status": "not_run_this_revision"
+  },
+  {
+    "repo": "RosettaCommons/RFD4-Proteina",
+    "revision": "191c5e4af0402364cf001a05903d466befd99273",
+    "source_url": "https://github.com/RosettaCommons/RFD4-Proteina/tree/191c5e4af0402364cf001a05903d466befd99273",
+    "readme_sha256": "478168d2520ec0d7ad3b2344f4ffe4920500c35493f6ba3167957cf9de6a72c7",
+    "readme_bytes": 15007,
+    "local_readme": "state/research/changjiang-rsi-20261116/sources/RosettaCommons-RFD4-Proteina-README.md",
+    "retrieved_date": "2026-11-16",
+    "execution_status": "not_run_this_revision"
+  },
+  {
+    "repo": "PacesaLab/BindCraft2",
+    "revision": "8c1a858fdc1bfc94c60846ff11a0d01c9aa44136",
+    "source_url": "https://github.com/PacesaLab/BindCraft2/tree/8c1a858fdc1bfc94c60846ff11a0d01c9aa44136",
+    "readme_sha256": "be300e238ecdc1d4444bd3cbc8ec00cd6729bbf78710a6a61564d00539607f38",
+    "readme_bytes": 17298,
+    "local_readme": "state/research/changjiang-rsi-20261116/sources/PacesaLab-BindCraft2-README.md",
+    "retrieved_date": "2026-11-16",
+    "execution_status": "not_run_this_revision"
+  },
+  {
+    "repo": "bytedance/PXDesign",
+    "revision": "f788441313c84c3074fe9596ac2433f96b15c763",
+    "source_url": "https://github.com/bytedance/PXDesign/tree/f788441313c84c3074fe9596ac2433f96b15c763",
+    "readme_sha256": "68b056e40be9c4f01d246b94960b3459eec22d4a2abfbaad1c04c4f6bbdbfda0",
+    "readme_bytes": 28463,
+    "local_readme": "state/research/changjiang-rsi-20261116/sources/bytedance-PXDesign-README.md",
+    "retrieved_date": "2026-11-16",
+    "execution_status": "not_run_this_revision"
+  }
+]
