@@ -7,6 +7,12 @@
 - `pyproject.toml` and `uv.lock` define the Python environment; implementation uses `src/aidd_agent/`, tests use `tests/`. No dependency on quant-agent code, data or accounts.
 - The post-competition learning route lives in `docs/learning/plan.md`. The canonical checkup command is `aidd-checkup`; `scripts/run_molecular_checkup.py` and `aidd_agent.molecular_checkup` remain compatibility entries. Lessons and engineering/learner acceptance are separate under `docs/learning/`. Preserve all CYP artifacts and protocols; learning work does not reopen competition fitting or submissions. ESOL fitting requires the source/split/resource lock described in the learning plan.
 
+## Competition confidentiality
+
+- Until a competition ends, its strategies, protocols, parameters, results, failure analyses, candidate summaries/hashes and candidate sequences/structures must not be pushed to a public repository. Protect research summaries as well as raw artifacts.
+- Before every remote synchronization containing competition work, verify the actual push destination is private using authenticated platform evidence. If visibility is public or cannot be confirmed, stop that push and keep the work local; general GitHub synchronization authorization does not override this restriction.
+- Keep raw candidate artifacts under ignored `state/` even when the repository is private. The end of a competition is not automatic permission to publish; obtain explicit publication authorization before making competition assets public.
+
 ## CYP research invariants
 
 - Raw downloads are immutable, hashed and stored under ignored `state/`; never infer missing labels as zero or use test labels/leaderboard feedback for model selection.
